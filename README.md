@@ -1,1 +1,0 @@
-# VRT---latihan-melawan-keengganan
